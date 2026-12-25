@@ -1,4 +1,5 @@
 import { A, createAsync, query, redirect, useLocation } from "@solidjs/router";
+import { HttpStatusCode } from "@solidjs/start";
 import { Head } from "~/components/head";
 import { getSite } from "~/site/context";
 import MreisNotFound from "~/sites/mreis/pages/not-found";
@@ -26,6 +27,7 @@ export default function NotFound() {
   createAsync(() => getHandleRedirectsQuery(path));
   return (
     <main class="text-center mx-auto p-4">
+      <HttpStatusCode code={404} />
       <Head title="Not Found" description={`The page ${path} was not found.`} />
 
       <h2 class=" text-3xl font-mono text-cad2 mt-8 mb-1">
