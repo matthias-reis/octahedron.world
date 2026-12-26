@@ -36,6 +36,15 @@ octahedron.world/
 └── redirects.json        # Generated slug aliases (do not edit)
 ```
 
+### The mreis site shell (`src/sites/mreis/`)
+
+Carried over from the standalone mreis.me repo, retired into this one: pure
+black/white palette via `col-fg`/`col-bg` only (no other colors beyond a `cta`
+accent and the logo's transparency), one `H1` per page with only `H2`/`H3`
+below it, and a fixed header (`Logo` left, theme switcher right, nav to the
+switcher's left). Reuse `typography.tsx`'s components rather than inline
+Tailwind classes for text.
+
 ## Content System
 
 There is exactly **one** content workflow: MDS. Every file in `_content/` is an
