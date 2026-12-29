@@ -337,10 +337,6 @@ html.site-mreis ::selection {
 }
 
 
-.pcsc-bd {
-  @apply backdrop-blur-md backdrop-brightness-110 backdrop-saturate-150 backdrop-contrast-75;
-}
-
 
 
 

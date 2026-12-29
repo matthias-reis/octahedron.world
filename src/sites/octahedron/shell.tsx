@@ -1,5 +1,5 @@
 import { useLocation } from "@solidjs/router";
-import { createEffect, type ParentComponent, Suspense } from "solid-js";
+import { createEffect, on, type ParentComponent, Suspense } from "solid-js";
 import { Footer } from "~/components/footer";
 import Nav from "~/components/nav";
 import { colorSpaceStyle } from "~/color/palette";
@@ -9,15 +9,13 @@ import { colorSpace, setColorSpace } from "~/store/color-space";
 export const OctahedronShell: ParentComponent = (props) => {
   const location = useLocation();
 
-  createEffect(() => {
-    // Set colorSpace based on pathname to avoid flicker from a
-    // two-step reset→override pattern. Add more routes here as needed.
-    if (location.pathname.startsWith("/pcsc-one")) {
-      setColorSpace("pcsc-one");
-    } else {
-      setColorSpace("petrol");
-    }
-  });
+  // Every page starts from the default; one with its own colour sets it itself.
+  createEffect(
+    on(
+      () => location.pathname,
+      () => setColorSpace("petrol"),
+    ),
+  );
 
   return (
     <div style={colorSpaceStyle(colorSpace())}>

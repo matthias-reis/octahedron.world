@@ -1,5 +1,5 @@
 import { query } from '@solidjs/router';
-import { fetchLocal } from '~/pcsc/server/fetch';
+import { fetchLocal } from './fetch-local';
 import type { TrafficResponse } from '~/server/traffic-stats';
 
 export const fetchTrafficAll = query(
