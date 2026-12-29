@@ -65,12 +65,6 @@ digital / coding experiments I've been doing over the years.
 - There's the [Hermetics](https://octahedron.world/hermetics) space, that covers
   my take on Urban Fantasy. Together with my wife I even managed to write a
   complete novel. That I still love very much.
-- If you want a first glance into my music taste, there is _PCSC_, the
-  [Perfect Circle Song Contest](https://octahedron.world/pcsc-one). This is also
-  by far the most complex section. I capture song votings via Raycast on my mac
-  through Apple Script into an API endpoint that stores the result in a database
-  and the frontend over there makes it queryable. More than 7000 songs, ranked
-  and browsable over at [PCSC One](https://octahedron.world/pcsc-one).
 
 ## Technology
 

@@ -139,8 +139,8 @@ failing the build.
 
 **`type: none`** is not a renderer. It marks a page that belongs in `data.json`
 (so its metadata stays queryable) but must _not_ get a generated route —
-`content.ts` filters it out of `routes.json`. It is used by `pcsc-one` and
-`pcsc-contest`, which own hand-written file routes in `src/routes/`.
+`content.ts` filters it out of `routes.json`. It is for pages that own a
+hand-written file route in `src/routes/`; no page uses it at the moment.
 
 ### Microsites (`type: microsite`)
 
